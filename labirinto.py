@@ -108,7 +108,9 @@ class Jogo:
             atual_x = prox[0]
             atual_y = prox[1]
 
-        print("".join(self.mapa))
+
+        with open("resposta.txt", "w") as file:
+            file.write("".join(self.mapa))
 
 
         return
